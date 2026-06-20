@@ -1,0 +1,11 @@
+name: Assignment Verification Workflow
+
+on:
+  workflow_dispatch: # This allows us to click a button to run it manually
+
+jobs:
+  verify-assignment:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 24f3002070@ds.study.iitm.ac.in
+        run: echo "GitHub Action verification step complete!"
